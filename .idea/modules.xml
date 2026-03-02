@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Full-Stack-App.iml" filepath="$PROJECT_DIR$/Full-Stack-App.iml" />
+      <module fileurl="file://$PROJECT_DIR$/angular-app/angular-app.iml" filepath="$PROJECT_DIR$/angular-app/angular-app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/keycloakify/keycloakify.iml" filepath="$PROJECT_DIR$/keycloakify/keycloakify.iml" />
+    </modules>
+  </component>
+</project>
